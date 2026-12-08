@@ -12,7 +12,7 @@ harvey kwak, backend engineer
 java · kotlin · spring-boot · mysql · dynamodb
 ```
 
-**[\[ resume \]](https://harvey-kwak.vercel.app/resume)** &nbsp; **[\[ blog \]](https://hyungseok-kwak.vercel.app/blog)** &nbsp; **[\[ wohol.co.kr \]](https://wohol.co.kr)**
+**[\[ resume \]](https://harvey-kwak.vercel.app/resume)** &nbsp; **[\[ blog \]](https://hyungseok-kwak.vercel.app/blog)**
 
 ### Experience
 
@@ -23,9 +23,7 @@ java · kotlin · spring-boot · mysql · dynamodb
 
 ### Projects
 
-```
-2026.09 ~           wohol.co.kr      호주 워킹홀리데이 정보 플랫폼
-```
+<pre>2026.09 ~           <a href="https://wohol.co.kr">wohol.co.kr</a>      호주 워킹홀리데이 정보 플랫폼</pre>
 
 ### Posts
 
