@@ -27,7 +27,7 @@
 - **Musinsa** · Product Engineer Intern, Fulfillment Optimization · 2026.03 ~ 2026.09
 - **Adena Software** · Backend Developer, Payments · 2024.10 ~ 2026.03
 
-### Side Project
+### Projects
 
 - **[wohol.co.kr](https://wohol.co.kr)** · 호주 워킹홀리데이 정보 플랫폼 · 2026.09 ~
 
