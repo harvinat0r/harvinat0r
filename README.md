@@ -29,7 +29,7 @@
 
 ### Side Project
 
-- **[wohol.co.kr](https://wohol.co.kr)** · 호주 워킹홀리데이 정보 플랫폼 · 기획부터 FE·BE까지 1인 개발·운영 · 2026.09 ~
+- **[wohol.co.kr](https://wohol.co.kr)** · 호주 워킹홀리데이 정보 플랫폼 · 2026.09 ~
 
 ### Posts
 
