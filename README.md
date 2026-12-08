@@ -1,35 +1,31 @@
-<h2 align="center">Hyungseok (Harvey) Kwak</h2>
+```
+██╗  ██╗ █████╗ ██████╗ ██╗   ██╗███████╗██╗   ██╗    ██╗  ██╗██╗    ██╗ █████╗ ██╗  ██╗
+██║  ██║██╔══██╗██╔══██╗██║   ██║██╔════╝╚██╗ ██╔╝    ██║ ██╔╝██║    ██║██╔══██╗██║ ██╔╝
+███████║███████║██████╔╝██║   ██║█████╗   ╚████╔╝     █████╔╝ ██║ █╗ ██║███████║█████╔╝
+██╔══██║██╔══██║██╔══██╗╚██╗ ██╔╝██╔══╝    ╚██╔╝      ██╔═██╗ ██║███╗██║██╔══██║██╔═██╗
+██║  ██║██║  ██║██║  ██║ ╚████╔╝ ███████╗   ██║       ██║  ██╗╚███╔███╔╝██║  ██║██║  ██╗
+╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  ╚═══╝  ╚══════╝   ╚═╝       ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═╝
+```
 
-<p align="center">비즈니스 가치를 고민하는 백엔드 개발자</p>
+```
+harvey kwak, backend engineer
+java · kotlin · spring-boot · mysql · dynamodb
+```
 
-<p align="center">
-  <a href="https://harvey-kwak.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
-  <a href="https://hyungseok-kwak.vercel.app/blog"><img src="https://img.shields.io/badge/Tech_Blog-20C997?style=for-the-badge&logo=astro&logoColor=white" alt="Tech Blog"></a>
-  <a href="https://wohol.co.kr"><img src="https://img.shields.io/badge/wohol.co.kr-3182F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="wohol.co.kr"></a>
-</p>
-
-<br>
-
-### Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB">
-  <img src="https://img.shields.io/badge/Temporal-000000?style=flat-square&logo=temporal&logoColor=white" alt="Temporal">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
-</p>
+**[\[ resume \]](https://harvey-kwak.vercel.app/resume)** &nbsp; **[\[ blog \]](https://hyungseok-kwak.vercel.app/blog)** &nbsp; **[\[ wohol.co.kr \]](https://wohol.co.kr)**
 
 ### Experience
 
-- **Musinsa** · Product Engineer Intern, Fulfillment Optimization · 2026.03 ~ 2026.09
-- **Adena Software** · Backend Developer, Payments · 2024.10 ~ 2026.03
+```
+2026.03 ~ 2026.09   musinsa          product engineer intern, fulfillment optimization
+2024.10 ~ 2026.03   adena software   backend developer, payments
+```
 
 ### Projects
 
-- **[wohol.co.kr](https://wohol.co.kr)** · 호주 워킹홀리데이 정보 플랫폼 · 2026.09 ~
+```
+2026.09 ~           wohol.co.kr      호주 워킹홀리데이 정보 플랫폼
+```
 
 ### Posts
 
