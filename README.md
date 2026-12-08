@@ -12,7 +12,7 @@ harvey kwak, backend engineer
 java · kotlin · spring-boot · mysql · dynamodb
 ```
 
-**[\[ resume \]](https://harvey-kwak.vercel.app/resume)** &nbsp; **[\[ blog \]](https://hyungseok-kwak.vercel.app/blog)**
+**[\[ resume \]](https://hyungseok-kwak.vercel.app/resume)** &nbsp; **[\[ blog \]](https://hyungseok-kwak.vercel.app/blog)**
 
 ### Experience
 
